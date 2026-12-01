@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         SPPGame Trainer by otoongod
-// @match        https://warkopsimulator.pages.dev/*
+// @match        https://dapursppgame.pages.dev/*
 // @run-at       document-idle
 // @grant        unsafeWindow
 // @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
