@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Trainer SPPGame by otoongod
-// @namespace    http://tampermonkey.net/
+// @namespace    SPPGame
 // @version      1.0
 // @description  trainer games web based
 // @author       OTOONGOD
